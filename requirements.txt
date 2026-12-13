@@ -1,0 +1,9 @@
+streamlit==1.45.1
+mediapipe==0.10.21
+numpy<2
+opencv-contrib-python==4.11.0.86
+pandas<3
+pillow
+pyarrow<22
+fpdf2
+scikit-learn<1.8

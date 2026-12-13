@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+images/
+product_images/
+*.pdf
+.streamlit/secrets.toml
